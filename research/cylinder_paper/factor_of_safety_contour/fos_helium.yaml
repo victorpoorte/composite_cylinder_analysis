@@ -1,0 +1,4 @@
+include_common: "common.yaml"
+
+loading:
+  operating_temperature: 4  # K

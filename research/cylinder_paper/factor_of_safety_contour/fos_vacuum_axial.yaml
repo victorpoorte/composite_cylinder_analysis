@@ -1,0 +1,29 @@
+include_common: "common.yaml"
+
+geometry:
+  thickness:
+    min: 0.0001
+    max: 0.003
+    step: 0.0005
+
+loading:
+  inner_pressure: 0
+  outer_pressure: 100.0e+03
+  axial_load: -1.0e+06
+  operating_temperature: 296  # K
+
+plotting:
+  axis:
+    x:
+      min: 0
+      max: 3
+      step: 0.5
+      label: "Total Thickness [mm]"
+      scale: 1.0e+03
+    y:
+      min: 0
+      max: 90
+      step: 15
+      label: Winding Angle [$^\circ$]
+  levels: [0.5, 1.0, 2.0, 4.0, 6.0]
+  display_failure_transitions: True
